@@ -1,0 +1,3 @@
+# https://adrianpeticila.github.io/b2b-bullshit-detector
+
+- [index.html](https://adrianpeticila.github.io/b2b-bullshit-detector/index.html)
